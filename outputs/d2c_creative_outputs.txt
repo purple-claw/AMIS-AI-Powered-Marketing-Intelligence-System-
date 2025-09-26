@@ -1,0 +1,27 @@
+🎯 AI-Generated Creative Copy (Based on Top Campaign)
+
+Campaign Analysis:
+================
+Category: Skin Care
+Campaign ID: CAMP_013
+Channel: Instagram Influencer
+ROAS: 12.16
+CAC: $3.48
+Conversion Rate: 1.25%
+SEO Position: 22.0
+Monthly Searches: 18,749
+
+Creative Outputs:
+================
+
+1. Ad Headline (Instagram):
+""Glow Now: Unlock Radiant Skin!""
+
+2. SEO Meta Description:
+""Discover radiant skin with our top-rated Skin Care products! Join the glow-up trend. Shop now for exclusive deals and transform your routine!""
+
+3. PDP Snippet:
+"Unlock radiant skin with our trusted skin care formula, loved by thousands and backed by impressive results—achieving a remarkable 12.16 ROAS and a 270.4% retention rate! Join the community of satisfied customers and experience the transformative power that has made us a top choice in skin care, as seen on your favorite Instagram influencers."
+
+Generation Method: OpenAI GPT-4o-mini
+Generated: 2025-09-26 11:25:30

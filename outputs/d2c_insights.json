@@ -1,0 +1,132 @@
+{
+  "summary": {
+    "total_campaigns": 50,
+    "total_categories": 5,
+    "total_revenue": 232276.19,
+    "total_spend": 53564.64,
+    "overall_roas": 4.34,
+    "avg_cac": 6.08,
+    "best_performing_category": "Skin Care",
+    "analysis_date": "2025-09-26T11:25:30.360362"
+  },
+  "category_analysis": [
+    {
+      "category": "Skin Care",
+      "total_campaigns": 8,
+      "funnel_metrics": {
+        "avg_roas": 5.27,
+        "avg_cac": 10.36,
+        "avg_retention_rate": 1.447,
+        "total_revenue": 39096.92,
+        "total_spend": 7650.76,
+        "roi_percentage": 426.7
+      },
+      "seo_metrics": {
+        "opportunity_score": 0.55,
+        "avg_seo_position": 26.8,
+        "monthly_search_volume": 27059,
+        "avg_conversion_rate": 3.46
+      },
+      "performance_grade": "B+",
+      "recommendations": [
+        "\ud83c\udfaf Improve SEO ranking with targeted keyword optimization"
+      ]
+    },
+    {
+      "category": "Home Decor",
+      "total_campaigns": 10,
+      "funnel_metrics": {
+        "avg_roas": 11.47,
+        "avg_cac": 5.76,
+        "avg_retention_rate": 1.771,
+        "total_revenue": 64638.23,
+        "total_spend": 11344.7,
+        "roi_percentage": 1047.5
+      },
+      "seo_metrics": {
+        "opportunity_score": 0.54,
+        "avg_seo_position": 27.0,
+        "monthly_search_volume": 31495,
+        "avg_conversion_rate": 2.49
+      },
+      "performance_grade": "B+",
+      "recommendations": [
+        "\ud83c\udfaf Improve SEO ranking with targeted keyword optimization"
+      ]
+    },
+    {
+      "category": "Fitness Gear",
+      "total_campaigns": 10,
+      "funnel_metrics": {
+        "avg_roas": 4.23,
+        "avg_cac": 7.27,
+        "avg_retention_rate": 2.878,
+        "total_revenue": 28270.03,
+        "total_spend": 10515.44,
+        "roi_percentage": 323.0
+      },
+      "seo_metrics": {
+        "opportunity_score": 0.53,
+        "avg_seo_position": 24.4,
+        "monthly_search_volume": 28133,
+        "avg_conversion_rate": 2.37
+      },
+      "performance_grade": "B+",
+      "recommendations": [
+        "\ud83c\udfaf Improve SEO ranking with targeted keyword optimization"
+      ]
+    },
+    {
+      "category": "Astrology Services",
+      "total_campaigns": 10,
+      "funnel_metrics": {
+        "avg_roas": 8.81,
+        "avg_cac": 2.21,
+        "avg_retention_rate": 0.785,
+        "total_revenue": 42667.99,
+        "total_spend": 8484.88,
+        "roi_percentage": 780.9
+      },
+      "seo_metrics": {
+        "opportunity_score": 0.48,
+        "avg_seo_position": 29.0,
+        "monthly_search_volume": 25647,
+        "avg_conversion_rate": 2.58
+      },
+      "performance_grade": "B",
+      "recommendations": [
+        "\ud83d\udcc8 Focus on SEO content strategy for organic growth",
+        "\ud83c\udfaf Improve SEO ranking with targeted keyword optimization"
+      ]
+    },
+    {
+      "category": "Supplements",
+      "total_campaigns": 12,
+      "funnel_metrics": {
+        "avg_roas": 4.53,
+        "avg_cac": 5.7,
+        "avg_retention_rate": 1.181,
+        "total_revenue": 57603.02,
+        "total_spend": 15568.86,
+        "roi_percentage": 352.6
+      },
+      "seo_metrics": {
+        "opportunity_score": 0.47,
+        "avg_seo_position": 27.9,
+        "monthly_search_volume": 24811,
+        "avg_conversion_rate": 2.24
+      },
+      "performance_grade": "B",
+      "recommendations": [
+        "\ud83d\udcc8 Focus on SEO content strategy for organic growth",
+        "\ud83c\udfaf Improve SEO ranking with targeted keyword optimization"
+      ]
+    }
+  ],
+  "methodology": {
+    "cac_formula": "spend_usd / first_purchase",
+    "roas_formula": "revenue_usd / spend_usd",
+    "retention_formula": "repeat_purchase / first_purchase",
+    "seo_score_formula": "0.4*norm_search_vol + 0.4*norm_position + 0.2*norm_conversion"
+  }
+}
